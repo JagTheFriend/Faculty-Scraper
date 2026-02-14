@@ -18,13 +18,16 @@ A robust Go-based utility designed to aggregate, normalize, and export faculty d
 
 ```text
 .
-├── main.go               # Entry point: Orchestrates scraping and JSON encoding
-├── data/                 # Source directory containing .csv files from various schools
-├── faculty.json          # Generated output file
+├── main.go
+├── data/               
+│   ├── cse.csv
+│   ├── mechanical.csv
+│   └── ... (other CSVs)
+├── output/             
+│   └── faculty.json
 └── cmd/
-    ├── scraper.go        # Core logic: File traversal and header mapping
-    └── type.go           # Data models and JSON tags
-
+    ├── scraper.go
+    └── type.go
 ```
 
 ## Data Model
